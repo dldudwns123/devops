@@ -22,7 +22,7 @@ spec:
       containers:
         - name: web
 
-          image: ghcr.io/dldudwns123/guestbook:v2
+          image: ghcr.io/dldudwns123/guestbook:15eb06e
 
           ports:
             - containerPort: 5000
